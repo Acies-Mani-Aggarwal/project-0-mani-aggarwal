@@ -1,4 +1,4 @@
-# project-template
+# gai-project-template
 
 ## Problem
 
