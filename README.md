@@ -1,4 +1,4 @@
-# gai-project-template
+# Project-0-Mani-Aggarwal
 
 ## Problem
 
